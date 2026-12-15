@@ -3,8 +3,8 @@
 Official repository for the paper **"TCPTrack: Learning Tiny Clue-Prompted Vision Transformer for UAV Small Object Tracking"** (submitted to *IEEE Transactions on Circuits and Systems for Video Technology*).
 
 - **Paper:** [Under Review]
-- **Code:** [GitHub Repository](INSERT_CODE_LINK) *(Currently restricted; see the notice below)*
-- **Raw Tracking Results of TCPTrack (Baidu Netdisk):** [Download Link](INSERT_TCPTRACK_BAIDU_LINK) (Extraction Code: `INSERT_CODE`)
+- **Code:** [GitHub Repository](https://github.com/dyx924/TCPTrack) 
+- **Raw Tracking Results of TCPTrack (Baidu Netdisk):** [Download Link](https://pan.baidu.com/s/1SacJoASEZrbR1MNrDgQQRg) (Extraction Code: `psun`)
 
 ---
 
@@ -21,15 +21,15 @@ To facilitate transparent verification and fair comparison by reviewers and fell
 All raw prediction files follow the standard `[x, y, w, h]` per-frame `.txt` format. While the raw tracking prediction files of **TCPTrack** are provided via the Baidu Netdisk link at the top of this page, the raw results of representative comparative trackers evaluated under identical protocols are provided below.
 
 ### 1. Download Link (Comparative Trackers)
-- **Raw Tracking Results of Comparative Trackers (Baidu Netdisk):** [Download Link](INSERT_COMPARATIVE_BAIDU_LINK) (Extraction Code: `INSERT_CODE`)
+- **Raw Tracking Results of Comparative Trackers (Baidu Netdisk):** [Download Link](https://pan.baidu.com/s/1j_FK-Ntl7gglSzgLbDTXzg) (Extraction Code: `x9wr`)
 
 ### 2. Directory Organization of Raw Results
 After downloading and extracting the archives from Baidu Netdisk, the prediction files are organized as follows:
 
 ```text
-tracking_results/
+raw results for others/
 ├── DTB70/
-│   ├── TCPTrack/
+│   ├── SMAT/
 │   │   ├── <sequence_1>.txt
 │   │   └── ...
 │   ├── OSTrack/
@@ -48,10 +48,10 @@ tracking_results/
 
 We evaluate TCPTrack across seven public UAV and small object tracking benchmarks:
 
-1. **DTB70**: *Visual Object Tracking for Unmanned Aerial Vehicles: A Benchmark and New Motion Models* | [Official GitHub](https://github.com/flyers/drone-tracking)
-2. **UAVDT**: *The Unmanned Aerial Vehicle Benchmark: Object Detection and Tracking* | [Project Page](https://sites.google.com/view/grli-uavdt/)
-3. **UAV20L**: *A Benchmark and Simulator for UAV Tracking* | [Official Page](https://cemse.kaust.edu.sa/ivul/uav123)
-4. **UAV123**: *A Benchmark and Simulator for UAV Tracking* | [Official Page](https://cemse.kaust.edu.sa/ivul/uav123)
-5. **UAVTrack112** (112 sequences): *Onboard Real-Time Aerial Tracking with Efficient Siamese Anchor Proposal Network* | [Official GitHub](https://github.com/vision4robotics/UAVTrack112)
-6. **UAV123@10fps** : *A Benchmark and Simulator for UAV Tracking* | [Official Page](https://cemse.kaust.edu.sa/ivul/uav123)
-7. **LaTOT**: *Tiny Object Tracking: A Large-Scale Dataset and a Baseline* | [Official Link](INSERT_LATOT_LINK)
+1. **DTB70** (70 sequences): *Visual Object Tracking for Unmanned Aerial Vehicles: A Benchmark and New Motion Models* | [Official GitHub](https://github.com/flyers/drone-tracking)
+2. **UAVDT** (50 sequences): *The Unmanned Aerial Vehicle Benchmark: Object Detection and Tracking* | [Project Page](https://sites.google.com/view/grli-uavdt/)
+3. **UAV20L**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27)
+4. **UAV123**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27)
+5. **UAVTrack112** (112 sequences): *Onboard Real-Time Aerial Tracking with Efficient Siamese Anchor Proposal Network* | [Paper](https://ieeexplore.ieee.org/document/9477413)
+6. **UAV123@10fps**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27)
+7. **LaTOT**: *Tiny Object Tracking: A Large-Scale Dataset and a Baseline* | [Paper](https://ieeexplore.ieee.org/document/10035907)
