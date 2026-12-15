@@ -48,10 +48,10 @@ raw results for others/
 
 We evaluate TCPTrack across seven public UAV and small object tracking benchmarks:
 
-1. **DTB70** (70 sequences): *Visual Object Tracking for Unmanned Aerial Vehicles: A Benchmark and New Motion Models* | [Official GitHub](https://github.com/flyers/drone-tracking)
-2. **UAVDT** (50 sequences): *The Unmanned Aerial Vehicle Benchmark: Object Detection and Tracking* | [Project Page](https://sites.google.com/view/grli-uavdt/)
-3. **UAV20L**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27)
-4. **UAV123**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27)
-5. **UAVTrack112** (112 sequences): *Onboard Real-Time Aerial Tracking with Efficient Siamese Anchor Proposal Network* | [Paper](https://ieeexplore.ieee.org/document/9477413)
-6. **UAV123@10fps**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27)
-7. **LaTOT**: *Tiny Object Tracking: A Large-Scale Dataset and a Baseline* | [Paper](https://ieeexplore.ieee.org/document/10035907)
+1. **DTB70** (70 sequences): *Visual Object Tracking for Unmanned Aerial Vehicles: A Benchmark and New Motion Models* | [Official GitHub](https://github.com/flyers/drone-tracking) | [Baidu Netdisk](https://pan.baidu.com/s/1GHju-tho_m44CwWV1CxmXA) (Code: `fy7m`)
+2. **UAVDT** (50 sequences): *The Unmanned Aerial Vehicle Benchmark: Object Detection and Tracking* | [Project Page](https://sites.google.com/view/grli-uavdt/) | [Baidu Netdisk](https://pan.baidu.com/s/18tws7uBcJC4f8R01ynVXfA) (Code: `twxm`)
+3. **UAV20L**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27) | [Baidu Netdisk](https://pan.baidu.com/s/1Ajsl0mvZFtxKlWN5Bb6y5A) (Code: `iure`)
+4. **UAV123**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27) | [Baidu Netdisk](https://pan.baidu.com/s/1Ajsl0mvZFtxKlWN5Bb6y5A) (Code: `iure`)
+5. **UAVTrack112** (112 sequences): *Onboard Real-Time Aerial Tracking with Efficient Siamese Anchor Proposal Network* | [Paper](https://ieeexplore.ieee.org/document/9477413) | [Baidu Netdisk](https://pan.baidu.com/s/1EwbjRY1QHYqBFGto_OYgVw) (Code: `868d`)
+6. **UAV123@10fps**: *A Benchmark and Simulator for UAV Tracking* | [Paper](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_27) | [Baidu Netdisk](https://pan.baidu.com/s/1Fj-drGzas9MgH3TMMXAtcA) (Code: `1u79`)
+7. **LaTOT**: *Tiny Object Tracking: A Large-Scale Dataset and a Baseline* | [Paper](https://ieeexplore.ieee.org/document/10035907) | [Baidu Netdisk](https://pan.baidu.com/s/1r59WC5qKaIBgoxLIoYNtGw) (Code: `3c3w`)
