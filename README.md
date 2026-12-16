@@ -10,9 +10,9 @@ Official repository for the paper **"TCPTrack: Learning Tiny Clue-Prompted Visio
 
 ## 📢 Notice on Source Code Availability
 
-This research was conducted in collaboration with **Magna Electronics** and **Longmen Laboratory**, and both institutions jointly hold the intellectual property and software copyright of this work. Moreover, as the core algorithm code serves as a key deliverable of ongoing funded research projects (including the Major Science and Technology Projects of Longmen Laboratory and provincial-level research programs), it is subject to the intellectual property protection regulations of the collaborating institutions as well as the acceptance and achievement management requirements of the funding projects. Consequently, the complete source code cannot be directly released to the public at this stage.
+This research was conducted in collaboration with **Magna Electronics** and **Longmen Laboratory**, and both institutions jointly hold the intellectual property and software copyright of this work. Moreover, as the core algorithm code serves as a key deliverable of ongoing funded research projects (including the Major Science and Technology Projects of Longmen Laboratory and provincial-level research programs), it is subject to the data privacy and confidentiality regulations of the collaborating institutions as well as the acceptance and achievement management requirements of the funding projects. Consequently, the complete source code cannot be directly released to the public at this stage.
 
-To facilitate transparent verification and fair comparison by reviewers and fellow researchers, we have released the complete **raw tracking results** of **TCPTrack** as well as those of representative comparative trackers across all evaluated benchmarks. We are also actively communicating with the relevant administrative departments to seek approval for open-sourcing the core inference code upon project acceptance.
+To facilitate fair comparison by researchers, we have released the complete **raw tracking results** of **TCPTrack** as well as those of representative comparative trackers across all evaluated benchmarks. We are also actively communicating with the relevant administrative departments to seek approval for open-sourcing the core inference code upon project acceptance.
 
 ---
 
